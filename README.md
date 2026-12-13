@@ -108,7 +108,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **码的挂B** `Model-Cheater` | 本人 | 自研 | 系列总入口：理念、项目索引与方法论 | 体系 / 索引 | Markdown | [本仓库](https://github.com/Fnckerpoi/Model-Cheater) |
 | **Cheater-IO** | 本人（fork 自 [Turbo1123/Turbo-IO](https://github.com/Turbo1123/Turbo-IO)） | fork / 在研 | 雷鸟 iO / RayNeo iO 非官方 SDK 与 iOS 客户端：语音 AI、录音、自定义通知、Codex 与 Web 显示预览 | 智能眼镜 / 执行 | Objective-C | [仓库](https://github.com/Fnckerpoi/Cheater-IO) |
-| **Cheater-Park** | 本人 | 自研 | 雷鸟 Park **官方** SDK（rapp）起步工程：眼镜应用打包为 `.rpk` 跑在官方 RayNeo AI App 上，免 APK 重打包与定制固件，与 Cheater-IO 走双 SDK 并行 | 智能眼镜 / 执行 | TypeScript | 本地 `main` 已提交（远端待建） |
+| **Cheater-Park** | 本人 | 自研 | 雷鸟 Park **官方** SDK（rapp）起步工程：眼镜应用打包为 `.rpk` 跑在官方 RayNeo AI App 上，免 APK 重打包与定制固件，与 Cheater-IO 走双 SDK 并行 | 智能眼镜 / 执行 | TypeScript | [仓库](https://github.com/Fnckerpoi/Cheater-Park) |
 | **openvela BES 芯片支持** `vendor_bes` | 他人（open-vela / 恒玄科技；方案由润欣科技提供） | 参考 | 为 BES2600 等芯片及开发板提供 openvela 适配与硬件驱动，支持可穿戴与 AIoT 设备开发；上游提示包含专有代码，使用前须核对许可 | 嵌入式 / 执行 | C / Linker Script | [仓库](https://github.com/open-vela/vendor_bes) · [中文说明](https://github.com/open-vela/vendor_bes/blob/dev/README_zh-cn.md) |
 | **Cortrix** | 本人（fork 自 [cortrix/cortrix](https://github.com/cortrix/cortrix)） | fork / 在研 | 面向 Agent 的语义存储与检索；计划基于 Obsidian 数据源构建支持远程 MCP 的知识库 SaaS，部署与多租户隔离尚待验证 | 记忆 / 知识检索 | C++ | [仓库](https://github.com/Fnckerpoi/cortrix) |
 | **DeepSeek Harness** `dsh` | 他人（DeepSeek AI） | 在用 | 开源 Agent Harness，「万物皆插件」架构，本系列核心理念的来源；开发者预览阶段，会有不兼容变更 | 编排 / 执行 | TypeScript | [仓库](https://github.com/deepseek-ai/deepseek-harness) |
